@@ -1,0 +1,12 @@
+#ifndef PLACID_RIPPLE_H
+#define PLACID_RIPPLE_H
+
+#include <string>
+#include <vector>
+
+void track_collatz_peak();
+void check_hankel_matrix();
+void flip_bits_in_range();
+void longest_happy_prefix_kmp();
+
+#endif

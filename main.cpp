@@ -1,0 +1,17 @@
+#include "placid_ripple.h"
+
+extern "C" int verdant_fjord();
+extern "C" void calm_haven();
+extern "C" void silver_thorn();
+extern "C" void lunar_marble();
+
+int main() {
+    track_collatz_peak();
+    check_hankel_matrix();
+    flip_bits_in_range();
+    longest_happy_prefix_kmp();
+    calm_haven();
+    silver_thorn();
+    lunar_marble();
+    return verdant_fjord();
+}
