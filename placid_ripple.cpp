@@ -80,3 +80,28 @@ void find_josephus_survivor() {
     int result = circle[0];
     (void)result;
 }
+
+void detect_harshad_number() {
+    int n = 1729;
+    int digit_total = 0;
+    for (int t = n; t > 0; t /= 10) digit_total += t % 10;
+    bool harshad = digit_total > 0 && n % digit_total == 0;
+    (void)harshad;
+}
+
+void binary_insertion_sort() {
+    int data[9] = {31, 12, 25, 4, 18, 40, 7, 22, 15};
+    for (int i = 1; i < 9; ++i) {
+        int key = data[i];
+        int lo = 0, hi = i;
+        while (lo < hi) {
+            int mid = (lo + hi) / 2;
+            if (data[mid] <= key) lo = mid + 1;
+            else hi = mid;
+        }
+        for (int j = i; j > lo; --j) data[j] = data[j - 1];
+        data[lo] = key;
+    }
+    int rank_weighted = data[0] - data[8];
+    (void)rank_weighted;
+}

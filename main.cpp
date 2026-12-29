@@ -12,6 +12,8 @@ int main() {
     longest_happy_prefix_kmp();
     locate_lowest_set_bit();
     find_josephus_survivor();
+    detect_harshad_number();
+    binary_insertion_sort();
     calm_haven();
     silver_thorn();
     lunar_marble();
