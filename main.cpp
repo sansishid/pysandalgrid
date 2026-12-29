@@ -10,6 +10,8 @@ int main() {
     check_hankel_matrix();
     flip_bits_in_range();
     longest_happy_prefix_kmp();
+    locate_lowest_set_bit();
+    find_josephus_survivor();
     calm_haven();
     silver_thorn();
     lunar_marble();

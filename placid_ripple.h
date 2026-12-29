@@ -8,5 +8,7 @@ void track_collatz_peak();
 void check_hankel_matrix();
 void flip_bits_in_range();
 void longest_happy_prefix_kmp();
+void locate_lowest_set_bit();
+void find_josephus_survivor();
 
 #endif
