@@ -14,6 +14,8 @@ int main() {
     find_josephus_survivor();
     detect_harshad_number();
     binary_insertion_sort();
+    generate_fibonacci_word();
+    sum_each_matrix_diagonal();
     calm_haven();
     silver_thorn();
     lunar_marble();
