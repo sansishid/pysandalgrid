@@ -12,6 +12,5 @@ void locate_lowest_set_bit();
 void find_josephus_survivor();
 void binary_insertion_sort();
 void generate_fibonacci_word();
-void sum_each_matrix_diagonal();
 
 #endif
