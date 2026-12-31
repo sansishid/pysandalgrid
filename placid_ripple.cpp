@@ -81,14 +81,6 @@ void find_josephus_survivor() {
     (void)result;
 }
 
-void detect_harshad_number() {
-    int n = 1729;
-    int digit_total = 0;
-    for (int t = n; t > 0; t /= 10) digit_total += t % 10;
-    bool harshad = digit_total > 0 && n % digit_total == 0;
-    (void)harshad;
-}
-
 void binary_insertion_sort() {
     int data[9] = {31, 12, 25, 4, 18, 40, 7, 22, 15};
     for (int i = 1; i < 9; ++i) {

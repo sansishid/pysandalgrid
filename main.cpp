@@ -12,7 +12,6 @@ int main() {
     longest_happy_prefix_kmp();
     locate_lowest_set_bit();
     find_josephus_survivor();
-    detect_harshad_number();
     binary_insertion_sort();
     generate_fibonacci_word();
     sum_each_matrix_diagonal();
